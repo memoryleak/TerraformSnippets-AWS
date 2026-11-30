@@ -1,0 +1,19 @@
+<snippet>
+<content><![CDATA[
+resource "aws_cloudwatchomni_alert" "${1:name}" {
+  name       = "${2:name}"        # Name of the alert.
+  profile_id = "${3:profile_id}"  # ID of the access profile the alert uses to evaluate its query and send notifications.
+  space_id   = "${4:space_id}"    # ID of the space that contains the alert.
+
+  # description           = ""     # Description of the alert.
+  # notifications_enabled = false  # Whether notifications are enabled for the alert.
+  # region                = ""     # Region where this resource will be managed.
+  # tags                  = {}     # Map of tags assigned to the resource.
+  # notification_rule {}  # One or more rules that determine when and where notifications are sent.
+  # rule {}  # Rule that defines how the alert is evaluated.
+}
+]]></content>
+<tabTrigger>aws_cloudwatchomni_alert</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages an Amazon CloudWatch Omni alert.</description>
+</snippet>

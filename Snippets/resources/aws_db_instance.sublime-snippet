@@ -62,6 +62,7 @@ resource "aws_db_instance" "${1:name}" {
   # region                                = ""     # Region where this resource will be managed.
   # replica_mode                          = ""     # Whether the replica is in either mounted or open-read-only mode.
   # replicate_source_db                   = ""     # Set this to specify that this resource is a Replica database, and to use this value as the source...
+  # replicate_source_db_cluster           = ""     # Identifier of a Multi-AZ DB cluster to use as the source for this read replica.
   # skip_final_snapshot                   = false  # Whether a final DB snapshot is created before the DB instance is deleted.
   # snapshot_identifier                   = ""     # Whether or not to create this database from a snapshot.
   # storage_encrypted                     = false  # Whether the DB instance is encrypted.

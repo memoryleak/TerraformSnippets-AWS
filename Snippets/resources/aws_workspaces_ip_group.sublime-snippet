@@ -1,11 +1,11 @@
 <snippet>
 <content><![CDATA[
 resource "aws_workspaces_ip_group" "${1:name}" {
-  name = "${2:name}"  # The name of the IP group.
+  name = "${2:name}"  # Name of the IP group.
 
-  # description = ""  # The description of the IP group.
+  # description = ""  # Description of the IP group.
   # region      = ""  # Region where this resource will be managed.
-  # tags        = {}  # A map of tags assigned to the WorkSpaces directory.
+  # tags        = {}  # Map of tags assigned to the WorkSpaces IP group.
   # rules {}  # One or more pairs specifying the IP group rule (in CIDR format) from which web requests originate.
 }
 ]]></content>

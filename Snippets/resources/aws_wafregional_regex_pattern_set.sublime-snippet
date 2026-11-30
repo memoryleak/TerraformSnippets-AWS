@@ -1,9 +1,9 @@
 <snippet>
 <content><![CDATA[
 resource "aws_wafregional_regex_pattern_set" "${1:name}" {
-  name = "${2:name}"  # The name or description of the Regex Pattern Set.
+  name = "${2:name}"  # Name or description of the Regex Pattern Set.
 
-  # regex_pattern_strings = []  # A list of regular expression (regex) patterns that you want AWS WAF to search for, such as B[a@]d...
+  # regex_pattern_strings = []  # List of regular expression (regex) patterns that you want AWS WAF to search for, such as B[a@]dB[...
   # region                = ""  # Region where this resource will be managed.
 }
 ]]></content>

@@ -10,7 +10,7 @@ resource "aws_wafv2_web_acl_rule_group_association" "${1:name}" {
   # managed_rule_group {}  # Managed Rule Group configuration.
   # rule_group_reference {}  # Custom Rule Group reference configuration.
   # timeouts {}
-  # visibility_config {}  # Defines and enables Amazon CloudWatch metrics and web request sample collection.
+  # visibility_config {}  # Configuration for Amazon CloudWatch metrics and web request sample collection.
 }
 ]]></content>
 <tabTrigger>aws_wafv2_web_acl_rule_group_association</tabTrigger>

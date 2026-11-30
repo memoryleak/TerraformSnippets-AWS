@@ -1,8 +1,8 @@
 <snippet>
 <content><![CDATA[
 resource "aws_wafv2_api_key" "${1:name}" {
-  scope         = "${2:scope}"  # Specifies whether this is for an AWS CloudFront distribution or for a regional application.
-  token_domains = [${3}]        # The domains that you want to be able to use the API key with, for example example.com.
+  scope         = "${2:scope}"  # Whether this is for an AWS CloudFront distribution or for a regional application.
+  token_domains = [${3}]        # Domains that you can use the API key with, for example example.com.
 
   # region = ""  # Region where this resource will be managed.
 }

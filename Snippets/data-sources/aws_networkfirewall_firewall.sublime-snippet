@@ -1,10 +1,11 @@
 <snippet>
 <content><![CDATA[
 data "aws_networkfirewall_firewall" "${1:name}" {
-  # arn    = ""  # ARN of the firewall.
-  # name   = ""  # Descriptive name of the firewall.
-  # region = ""  # Region where this resource will be managed.
-  # tags   = {}
+  # arn           = ""  # ARN of the firewall.
+  # firewall_type = ""  # Type of the firewall.
+  # name          = ""  # Descriptive name of the firewall.
+  # region        = ""  # Region where this resource will be managed.
+  # tags          = {}
 }
 ]]></content>
 <tabTrigger>data_aws_networkfirewall_firewall</tabTrigger>

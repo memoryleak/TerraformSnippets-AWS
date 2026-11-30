@@ -1,8 +1,8 @@
 <snippet>
 <content><![CDATA[
 resource "aws_waf_web_acl" "${1:name}" {
-  metric_name = "${2:metric_name}"  # The name or description for the Amazon CloudWatch metric of this web ACL.
-  name        = "${3:name}"         # The name or description of the web ACL.
+  metric_name = "${2:metric_name}"  # Name or description for the Amazon CloudWatch metric of this web ACL.
+  name        = "${3:name}"         # Name or description of the web ACL.
   default_action {
     type = "${4:type}"
   }

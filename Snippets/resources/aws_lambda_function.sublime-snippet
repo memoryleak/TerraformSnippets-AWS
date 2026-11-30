@@ -31,6 +31,7 @@ resource "aws_lambda_function" "${1:name}" {
   # tags                                 = {}     # Key-value map of tags for the Lambda function.
   # timeout                              = 0      # Amount of time your Lambda Function has to run in seconds.
   # use_resource_timeout_for_propagation = false  # Whether to apply resource level timeout values while retrying eventually consistent API operations.
+  # accelerator_config {}  # Configuration block for accelerator (GPU) resource requirements.
   # capacity_provider_config {}  # Configuration block for Lambda Capacity Provider.
   # dead_letter_config {}  # Configuration block for dead letter queue.
   # durable_config {}  # Configuration block for durable function settings.

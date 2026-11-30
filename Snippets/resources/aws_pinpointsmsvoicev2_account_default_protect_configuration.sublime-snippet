@@ -1,0 +1,12 @@
+<snippet>
+<content><![CDATA[
+resource "aws_pinpointsmsvoicev2_account_default_protect_configuration" "${1:name}" {
+  protect_configuration_id = "${2:protect_configuration_id}"  # ID of the protect configuration.
+
+  # region = ""  # Region where this resource will be managed.
+}
+]]></content>
+<tabTrigger>aws_pinpointsmsvoicev2_account_default_protect_configuration</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages the AWS End User Messaging SMS account default protect configuration.</description>
+</snippet>
