@@ -1,0 +1,13 @@
+<snippet>
+<content><![CDATA[
+resource "aws_pinpointsmsvoicev2_protect_configuration_association" "${1:name}" {
+  configuration_set_name   = "${2:configuration_set_name}"    # Name of the configuration set.
+  protect_configuration_id = "${3:protect_configuration_id}"  # ID of the protect configuration.
+
+  # region = ""  # Region where this resource will be managed.
+}
+]]></content>
+<tabTrigger>aws_pinpointsmsvoicev2_protect_configuration_association</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages an AWS End User Messaging SMS Protect Configuration Association.</description>
+</snippet>

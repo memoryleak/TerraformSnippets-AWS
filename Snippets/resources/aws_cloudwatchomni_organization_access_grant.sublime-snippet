@@ -1,0 +1,16 @@
+<snippet>
+<content><![CDATA[
+resource "aws_cloudwatchomni_organization_access_grant" "${1:name}" {
+  domain_id  = "${2:domain_id}"   # ID of the CloudWatch Omni organization domain the grant applies to.
+  name       = "${3:name}"        # Name of the access grant.
+  permission = "${4:permission}"  # Permission to grant.
+
+  # region = ""  # Region where this resource is managed.
+  # tags   = {}  # Map of tags assigned to the resource.
+  # principal {}  # Principal receiving the grant.
+}
+]]></content>
+<tabTrigger>aws_cloudwatchomni_organization_access_grant</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages a CloudWatch Omni Organization Access Grant.</description>
+</snippet>

@@ -1,9 +1,9 @@
 <snippet>
 <content><![CDATA[
 resource "aws_waf_byte_match_set" "${1:name}" {
-  name = "${2:name}"  # The name or description of the Byte Match Set.
+  name = "${2:name}"  # Name or description of the Byte Match Set.
 
-  # byte_match_tuples {}  # Specifies the bytes (typically a string that corresponds
+  # byte_match_tuples {}  # Settings for the bytes (typically a string that corresponds with ASCII characters) to search for...
 }
 ]]></content>
 <tabTrigger>aws_waf_byte_match_set</tabTrigger>

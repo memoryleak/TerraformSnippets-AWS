@@ -3,7 +3,7 @@
 resource "aws_s3files_synchronization_configuration" "${1:name}" {
   file_system_id = "${2:file_system_id}"  # File system ID.
 
-  # latest_version_number = 0
+  # latest_version_number = 0   # Version number of the synchronization configuration.
   # region                = ""  # Region where this resource will be managed.
   # expiration_data_rule {}  # Expiration data rule configuration.
   # import_data_rule {}  # One or more import data rules.

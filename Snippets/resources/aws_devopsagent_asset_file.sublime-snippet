@@ -1,0 +1,16 @@
+<snippet>
+<content><![CDATA[
+resource "aws_devopsagent_asset_file" "${1:name}" {
+  agent_space_id = "${2:agent_space_id}"  # Identifier of the Agent Space containing the asset.
+  asset_id       = "${3:asset_id}"        # Identifier of the asset containing the file.
+  path           = "${4:path}"            # Path of the file within the asset.
+
+  # metadata = ""  # JSON document describing the file.
+  # region   = ""  # Region where this resource will be managed.
+  # content {}  # File content.
+}
+]]></content>
+<tabTrigger>aws_devopsagent_asset_file</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages a file within an AWS DevOps Agent Asset.</description>
+</snippet>

@@ -2,7 +2,7 @@
 <content><![CDATA[
 data "aws_ec2_transit_gateway_attachments" "${1:name}" {
   # region = ""  # Region where this resource will be managed.
-  # tags   = {}
+  # tags   = {}  # Map of tags, each pair of which must exactly match a pair on the desired transit gateway attachme...
   # filter {}  # One or more configuration blocks containing name-values filters.
   # timeouts {}
 }

@@ -5,7 +5,7 @@ resource "aws_prometheus_resource_policy" "${1:name}" {
   workspace_id    = "${3:workspace_id}"     # ID of the workspace to attach the resource-based policy to.
 
   # region      = ""  # Region where this resource will be managed.
-  # revision_id = ""
+  # revision_id = ""  # Revision ID of the resource-based policy.
   # timeouts {}
 }
 ]]></content>

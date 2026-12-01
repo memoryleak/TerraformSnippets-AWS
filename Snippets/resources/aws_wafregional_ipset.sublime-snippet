@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 resource "aws_wafregional_ipset" "${1:name}" {
-  name = "${2:name}"  # The name or description of the IPSet.
+  name = "${2:name}"  # Name or description of the IPSet.
 
   # region = ""  # Region where this resource will be managed.
   # ip_set_descriptor {}  # One or more pairs specifying the IP address type (IPV4 or IPV6) and the IP address range (in CIDR...

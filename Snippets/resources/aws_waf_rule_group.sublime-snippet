@@ -1,11 +1,11 @@
 <snippet>
 <content><![CDATA[
 resource "aws_waf_rule_group" "${1:name}" {
-  metric_name = "${2:metric_name}"  # A friendly name for the metrics from the rule group
+  metric_name = "${2:metric_name}"  # Friendly name for the metrics from the rule group.
   name        = "${3:name}"         # Name of the rule group.
 
   # tags = {}  # Key-value map of resource tags.
-  # activated_rule {}  # A list of activated rules, see below
+  # activated_rule {}  # Set of activated rules.
 }
 ]]></content>
 <tabTrigger>aws_waf_rule_group</tabTrigger>

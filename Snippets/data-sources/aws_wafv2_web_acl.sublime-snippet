@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 data "aws_wafv2_web_acl" "${1:name}" {
-  scope = "${2:scope}"  # Specifies whether this is for an AWS CloudFront distribution or for a regional application.
+  scope = "${2:scope}"  # Whether this is for an AWS CloudFront distribution or for a regional application.
 
   # name         = ""  # Name of the WAFv2 Web ACL.
   # region       = ""  # Region where this resource will be managed.

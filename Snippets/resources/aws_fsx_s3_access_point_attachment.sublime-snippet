@@ -5,6 +5,7 @@ resource "aws_fsx_s3_access_point_attachment" "${1:name}" {
   type = "${3:type}"  # Type of S3 access point.
 
   # region = ""  # Region where this resource will be managed.
+  # ontap_configuration {}  # Configuration to use when creating and attaching an S3 access point to an FSx for NetApp ONTAP vo...
   # openzfs_configuration {}  # Configuration to use when creating and attaching an S3 access point to an FSx for OpenZFS volume.
   # s3_access_point {}  # S3 access point configuration.
   # timeouts {}

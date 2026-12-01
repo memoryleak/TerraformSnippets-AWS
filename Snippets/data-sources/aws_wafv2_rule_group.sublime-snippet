@@ -2,7 +2,7 @@
 <content><![CDATA[
 data "aws_wafv2_rule_group" "${1:name}" {
   name  = "${2:name}"   # Name of the WAFv2 Rule Group.
-  scope = "${3:scope}"  # Specifies whether this is for an AWS CloudFront distribution or for a regional application.
+  scope = "${3:scope}"  # Whether this is for an AWS CloudFront distribution or for a regional application.
 
   # region = ""  # Region where this resource will be managed.
 }
