@@ -2,7 +2,7 @@
 <content><![CDATA[
 data "aws_network_acls" "${1:name}" {
   # region = ""  # Region where this resource will be managed.
-  # tags   = {}  # Map of tags, each pair of which must exactly match
+  # tags   = {}  # Map of tags, each pair of which must exactly match a pair on the desired network ACLs.
   # vpc_id = ""  # VPC ID that you want to filter from.
   # filter {}  # Custom filter block as described below.
   # timeouts {}

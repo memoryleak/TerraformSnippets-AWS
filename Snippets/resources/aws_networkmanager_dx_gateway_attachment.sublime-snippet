@@ -5,7 +5,7 @@ resource "aws_networkmanager_dx_gateway_attachment" "${1:name}" {
   direct_connect_gateway_arn = "${3:direct_connect_gateway_arn}"  # ARN of the Direct Connect gateway attachment.
   edge_locations             = [${4}]                             # One or more core network edge locations to associate with the Direct Connect gateway attachment.
 
-  # routing_policy_label = ""  # The routing policy label to apply to the Direct Connect Gateway attachment for traffic routing de...
+  # routing_policy_label = ""  # Routing policy label to apply to the Direct Connect Gateway attachment for traffic routing decisi...
   # tags                 = {}  # Key-value tags for the attachment.
   # timeouts {}
 }

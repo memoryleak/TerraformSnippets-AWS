@@ -1,13 +1,13 @@
 <snippet>
 <content><![CDATA[
 resource "aws_neptune_subnet_group" "${1:name}" {
-  subnet_ids = [${2}]  # A list of VPC subnet IDs.
+  subnet_ids = [${2}]  # List of VPC subnet IDs.
 
-  # description = ""  # The description of the neptune subnet group.
-  # name        = ""  # The name of the neptune subnet group.
+  # description = ""  # Description of the neptune subnet group.
+  # name        = ""  # Name of the neptune subnet group.
   # name_prefix = ""  # Creates a unique name beginning with the specified prefix.
   # region      = ""  # Region where this resource will be managed.
-  # tags        = {}  # A map of tags to assign to the resource.
+  # tags        = {}  # Map of tags to assign to the resource.
 }
 ]]></content>
 <tabTrigger>aws_neptune_subnet_group</tabTrigger>

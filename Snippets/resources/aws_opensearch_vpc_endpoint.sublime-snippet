@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 resource "aws_opensearch_vpc_endpoint" "${1:name}" {
-  domain_arn = "${2:domain_arn}"  # ARN of the domain to create the endpoint for
+  domain_arn = "${2:domain_arn}"  # ARN of the domain to create the endpoint for.
   vpc_options {
     subnet_ids = [${3}]
   }

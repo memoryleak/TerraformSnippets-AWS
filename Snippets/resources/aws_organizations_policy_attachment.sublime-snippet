@@ -1,8 +1,8 @@
 <snippet>
 <content><![CDATA[
 resource "aws_organizations_policy_attachment" "${1:name}" {
-  policy_id = "${2:policy_id}"  # The unique identifier (ID) of the policy that you want to attach to the target.
-  target_id = "${3:target_id}"  # The unique identifier (ID) of the root, organizational unit, or account number that you want to a...
+  policy_id = "${2:policy_id}"  # Unique identifier (ID) of the policy that you want to attach to the target.
+  target_id = "${3:target_id}"  # Unique identifier (ID) of the root, organizational unit, or account number that you want to attac...
 
   # skip_destroy = false  # If set to true, destroy will **not** detach the policy and instead just remove the resource from...
 }

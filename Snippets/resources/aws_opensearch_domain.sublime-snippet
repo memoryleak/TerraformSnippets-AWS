@@ -6,7 +6,7 @@ resource "aws_opensearch_domain" "${1:name}" {
   # access_policies  = ""  # IAM policy document specifying the access policies for the domain.
   # advanced_options = {}  # Key-value string pairs to specify advanced configuration options.
   # engine_version   = ""  # Either Elasticsearch_X.Y or OpenSearch_X.Y to specify the engine version for the Amazon OpenSearc...
-  # ip_address_type  = ""  # The IP address type for the endpoint.
+  # ip_address_type  = ""  # IP address type for the endpoint.
   # region           = ""  # Region where this resource will be managed.
   # tags             = {}  # Map of tags to assign to the resource.
   # advanced_security_options {}  # Configuration block for fine-grained access control.

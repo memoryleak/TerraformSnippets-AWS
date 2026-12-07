@@ -1,0 +1,16 @@
+<snippet>
+<content><![CDATA[
+resource "aws_timestreaminfluxdb_db_backup" "${1:name}" {
+  db_resource_id = "${2:db_resource_id}"  # ID of the DB instance or DB cluster to back up.
+  name           = "${3:name}"            # Name of the backup.
+
+  # region         = ""  # Region where this resource will be managed.
+  # retention_days = 0   # Number of days to retain the backup.
+  # tags           = {}  # Map of tags assigned to the resource.
+  # timeouts {}
+}
+]]></content>
+<tabTrigger>aws_timestreaminfluxdb_db_backup</tabTrigger>
+<scope>source.terraform</scope>
+<description>Terraform resource for managing an Amazon Timestream for InfluxDB on-demand backup.</description>
+</snippet>

@@ -1,0 +1,17 @@
+<snippet>
+<content><![CDATA[
+resource "aws_eventbridgev2_event_bus" "${1:name}" {
+  name = "${2:name}"  # Name of the event bus.
+
+  # description              = ""  # Description of the event bus.
+  # encryption_configuration = {}  # Encryption configuration for the event bus.
+  # region                   = ""  # Region where this resource will be managed.
+  # storage_configuration    = {}  # Event storage configuration for the event bus.
+  # tags                     = {}  # Map of tags assigned to the resource.
+  # timeouts {}
+}
+]]></content>
+<tabTrigger>aws_eventbridgev2_event_bus</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages an Amazon EventBridge V2 event bus.</description>
+</snippet>

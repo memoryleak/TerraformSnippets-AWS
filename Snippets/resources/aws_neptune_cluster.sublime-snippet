@@ -18,7 +18,7 @@ resource "aws_neptune_cluster" "${1:name}" {
   # iam_roles                             = []     # List of ARNs for the IAM roles to associate to the Neptune Cluster.
   # kms_key_arn                           = ""     # ARN for the KMS encryption key.
   # neptune_cluster_parameter_group_name  = ""     # Cluster parameter group to associate with the cluster.
-  # neptune_instance_parameter_group_name = ""
+  # neptune_instance_parameter_group_name = ""     # Name of DB parameter group to apply to all instances in the cluster.
   # neptune_subnet_group_name             = ""     # Neptune subnet group to associate with this Neptune instance.
   # network_type                          = ""     # Network type of the Neptune cluster.
   # port                                  = 0      # Port on which the Neptune accepts connections.

@@ -1,18 +1,18 @@
 <snippet>
 <content><![CDATA[
 resource "aws_neptunegraph_graph" "${1:name}" {
-  provisioned_memory = ${2:0}
+  provisioned_memory = ${2:0}  # Provisioned memory-optimized Neptune Capacity Units (m-NCUs) to use for the graph.
 
-  # deletion_protection = false
-  # graph_name          = ""
-  # graph_name_prefix   = ""
-  # kms_key_identifier  = ""
-  # public_connectivity = false
+  # deletion_protection = false  # Value that indicates whether the Graph has deletion protection enabled.
+  # graph_name          = ""     # User-supplied name for the Graph.
+  # graph_name_prefix   = ""     # Creates a unique name beginning with the specified prefix.
+  # kms_key_identifier  = ""     # ARN for the KMS encryption key.
+  # public_connectivity = false  # Whether the Graph can be reached over the internet.
   # region              = ""     # Region where this resource will be managed.
-  # replica_count       = 0
+  # replica_count       = 0      # Number of replicas you want when finished.
   # tags                = {}     # Key-value tags for the graph.
   # timeouts {}
-  # vector_search_configuration {}
+  # vector_search_configuration {}  # Vector search configuration for the graph.
 }
 ]]></content>
 <tabTrigger>aws_neptunegraph_graph</tabTrigger>

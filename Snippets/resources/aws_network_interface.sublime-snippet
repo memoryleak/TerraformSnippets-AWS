@@ -14,7 +14,7 @@ resource "aws_network_interface" "${1:name}" {
   # ipv6_addresses            = []     # One or more specific IPv6 addresses from the IPv6 CIDR block range of your subnet.
   # ipv6_prefix_count         = 0      # Number of IPv6 prefixes that AWS automatically assigns to the network interface.
   # ipv6_prefixes             = []     # One or more IPv6 prefixes assigned to the network interface.
-  # private_ip                = ""
+  # private_ip                = ""     # Primary private IP address of the network interface within the subnet.
   # private_ip_list           = []     # List of private IPs to assign to the ENI in sequential order.
   # private_ip_list_enabled   = false  # Whether private_ip_list is allowed and controls the IPs to assign to the ENI and private_ips and...
   # private_ips               = []     # List of private IPs to assign to the ENI without regard to order.

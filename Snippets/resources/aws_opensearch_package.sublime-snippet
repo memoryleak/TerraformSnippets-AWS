@@ -2,7 +2,7 @@
 <content><![CDATA[
 resource "aws_opensearch_package" "${1:name}" {
   package_name = "${2:package_name}"  # Unique name for the package.
-  package_type = "${3:package_type}"  # The type of package.
+  package_type = "${3:package_type}"  # Type of package.
   package_source {
     s3_bucket_name = "${4:s3_bucket_name}"
     s3_key         = "${5:s3_key}"

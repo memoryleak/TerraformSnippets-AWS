@@ -6,10 +6,11 @@ resource "aws_arcregionswitch_plan" "${1:name}" {
   recovery_approach = "${4:recovery_approach}"  # Recovery approach for the plan.
   regions           = [${5}]                    # List of AWS regions involved in the plan.
 
-  # description                     = ""  # Description of the plan.
-  # primary_region                  = ""  # Primary region for the plan.
-  # recovery_time_objective_minutes = 0   # Recovery time objective in minutes.
-  # tags                            = {}  # Map of tags to assign to the resource.
+  # description                     = ""     # Description of the plan.
+  # primary_region                  = ""     # Primary region for the plan.
+  # recovery_time_objective_minutes = 0      # Recovery time objective in minutes.
+  # service_quota_checks_enabled    = false  # Whether to enable service quota checks for the plan.
+  # tags                            = {}     # Map of tags to assign to the resource.
   # associated_alarms {}  # CloudWatch alarms associated with the plan.
   # report_configuration {}  # Configuration for automated execution reports.
   # timeouts {}

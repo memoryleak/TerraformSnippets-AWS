@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 resource "aws_opensearch_inbound_connection_accepter" "${1:name}" {
-  connection_id = "${2:connection_id}"  # Specifies the ID of the connection to accept.
+  connection_id = "${2:connection_id}"  # ID of the connection to accept.
 
   # region = ""  # Region where this resource will be managed.
   # timeouts {}
