@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 data "aws_opensearchserverless_vpc_endpoint" "${1:name}" {
-  vpc_endpoint_id = "${2:vpc_endpoint_id}"  # The unique identifier of the endpoint.
+  vpc_endpoint_id = "${2:vpc_endpoint_id}"  # Unique identifier of the endpoint.
 
   # region = ""  # Region where this resource will be managed.
 }

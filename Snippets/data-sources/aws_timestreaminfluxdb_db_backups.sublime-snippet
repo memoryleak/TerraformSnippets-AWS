@@ -1,0 +1,11 @@
+<snippet>
+<content><![CDATA[
+data "aws_timestreaminfluxdb_db_backups" "${1:name}" {
+  # db_resource_id = ""  # ID of the DB instance or DB cluster to list backups for.
+  # region         = ""  # Region where this resource will be managed.
+}
+]]></content>
+<tabTrigger>data_aws_timestreaminfluxdb_db_backups</tabTrigger>
+<scope>source.terraform</scope>
+<description>Data source: Terraform data source for listing Amazon Timestream for InfluxDB backups.</description>
+</snippet>

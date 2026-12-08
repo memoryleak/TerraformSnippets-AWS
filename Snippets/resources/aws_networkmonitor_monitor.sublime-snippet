@@ -1,9 +1,9 @@
 <snippet>
 <content><![CDATA[
 resource "aws_networkmonitor_monitor" "${1:name}" {
-  monitor_name = "${2:monitor_name}"  # The name of the monitor.
+  monitor_name = "${2:monitor_name}"  # Name of the monitor.
 
-  # aggregation_period = 0   # The time, in seconds, that metrics are aggregated and sent to Amazon CloudWatch.
+  # aggregation_period = 0   # Time, in seconds, that metrics are aggregated and sent to Amazon CloudWatch.
   # region             = ""  # Region where this resource will be managed.
   # tags               = {}  # Key-value tags for the monitor.
 }

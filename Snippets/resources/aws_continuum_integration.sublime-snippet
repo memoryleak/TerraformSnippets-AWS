@@ -1,0 +1,13 @@
+<snippet>
+<content><![CDATA[
+resource "aws_continuum_integration" "${1:name}" {
+  name = "${2:name}"  # Name of the integration.
+
+  # region = ""  # Region where this resource will be managed.
+  # provider_configuration {}  # Code source configuration.
+}
+]]></content>
+<tabTrigger>aws_continuum_integration</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages an AWS Continuum integration.</description>
+</snippet>

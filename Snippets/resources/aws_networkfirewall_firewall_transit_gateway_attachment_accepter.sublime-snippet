@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 resource "aws_networkfirewall_firewall_transit_gateway_attachment_accepter" "${1:name}" {
-  transit_gateway_attachment_id = "${2:transit_gateway_attachment_id}"  # The unique identifier of the transit gateway attachment to accept.
+  transit_gateway_attachment_id = "${2:transit_gateway_attachment_id}"  # Unique identifier of the transit gateway attachment to accept.
 
   # region = ""  # Region where this resource will be managed.
   # timeouts {}

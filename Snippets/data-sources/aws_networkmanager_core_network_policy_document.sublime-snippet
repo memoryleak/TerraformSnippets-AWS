@@ -11,12 +11,12 @@ data "aws_networkmanager_core_network_policy_document" "${1:name}" {
     name = "${4:name}"
   }
 
-  # version = ""
-  # attachment_policies {}
-  # attachment_routing_policy_rules {}
-  # network_function_groups {}
-  # routing_policies {}
-  # segment_actions {}
+  # version = ""  # Version of the core network policy.
+  # attachment_policies {}  # In a core network, all attachments use the block argument attachment_policies section to map an a...
+  # attachment_routing_policy_rules {}  # Block argument that applies routing policies to attachments.
+  # network_function_groups {}  # Block argument that defines the service insertion actions you want to include.
+  # routing_policies {}  # Block argument that defines routing policies for controlling route propagation.
+  # segment_actions {}  # Block argument that defines how routing works between segments.
 }
 ]]></content>
 <tabTrigger>data_aws_networkmanager_core_network_policy_document</tabTrigger>

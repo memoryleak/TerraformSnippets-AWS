@@ -1,7 +1,7 @@
 <snippet>
 <content><![CDATA[
 data "aws_organizations_policies" "${1:name}" {
-  filter = "${2:filter}"  # The type of policies to be returned in the response.
+  filter = "${2:filter}"  # Type of policies to be returned in the response.
 }
 ]]></content>
 <tabTrigger>data_aws_organizations_policies</tabTrigger>

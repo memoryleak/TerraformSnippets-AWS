@@ -4,7 +4,7 @@ data "aws_nat_gateway" "${1:name}" {
   # region    = ""  # Region where this resource will be managed.
   # state     = ""  # State of the NAT Gateway (pending | failed | available | deleting | deleted ).
   # subnet_id = ""  # ID of subnet that the NAT Gateway resides in.
-  # tags      = {}  # Map of tags, each pair of which must exactly match
+  # tags      = {}  # Map of tags, each pair of which must exactly match a pair on the desired NAT Gateway.
   # vpc_id    = ""  # ID of the VPC that the NAT Gateway resides in.
   # filter {}  # Custom filter block as described below.
   # timeouts {}

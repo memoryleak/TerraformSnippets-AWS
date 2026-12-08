@@ -1,11 +1,11 @@
 <snippet>
 <content><![CDATA[
 data "aws_neptune_engine_version" "${1:name}" {
-  # default_only              = false
+  # default_only              = false  # Whether to return only default engine versions that match all other criteria.
   # engine                    = ""     # DB engine.
   # has_major_target          = false  # Whether to filter for engine versions that have a major target.
   # has_minor_target          = false  # Whether to filter for engine versions that have a minor target.
-  # latest                    = false
+  # latest                    = false  # Whether to return only the latest engine version that matches all other criteria.
   # parameter_group_family    = ""     # Name of a specific DB parameter group family.
   # preferred_major_targets   = []     # Ordered list of preferred major engine versions.
   # preferred_upgrade_targets = []     # Ordered list of preferred upgrade engine versions.

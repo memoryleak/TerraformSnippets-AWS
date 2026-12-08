@@ -5,7 +5,7 @@ resource "aws_networkmanager_vpc_attachment" "${1:name}" {
   subnet_arns     = [${3}]                  # Subnet ARNs of the VPC attachment.
   vpc_arn         = "${4:vpc_arn}"          # ARN of the VPC.
 
-  # routing_policy_label = ""  # The routing policy label to apply to the VPC attachment for traffic routing decisions.
+  # routing_policy_label = ""  # Routing policy label to apply to the VPC attachment for traffic routing decisions.
   # tags                 = {}  # Key-value tags for the attachment.
   # options {}  # Options for the VPC attachment.
   # timeouts {}

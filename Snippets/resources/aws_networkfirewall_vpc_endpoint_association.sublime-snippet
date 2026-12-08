@@ -1,13 +1,13 @@
 <snippet>
 <content><![CDATA[
 resource "aws_networkfirewall_vpc_endpoint_association" "${1:name}" {
-  firewall_arn = "${2:firewall_arn}"
-  vpc_id       = "${3:vpc_id}"
+  firewall_arn = "${2:firewall_arn}"  # ARN that identifies the firewall.
+  vpc_id       = "${3:vpc_id}"        # Unique identifier of the VPC for the endpoint association.
 
-  # description = ""
+  # description = ""  # Description of the VPC endpoint association.
   # region      = ""  # Region where this resource will be managed.
   # tags        = {}  # Map of resource tags to associate with the resource.
-  # subnet_mapping {}
+  # subnet_mapping {}  # ID for a subnet that's used in an association with a firewall.
   # timeouts {}
 }
 ]]></content>

@@ -6,7 +6,7 @@ resource "aws_networkfirewall_tls_inspection_configuration" "${1:name}" {
   # description              = ""  # Description of the TLS inspection configuration.
   # encryption_configuration = []  # Encryption configuration block.
   # region                   = ""  # Region where this resource will be managed.
-  # tags                     = {}
+  # tags                     = {}  # Map of resource tags to associate with the resource.
   # timeouts {}
   # tls_inspection_configuration {}  # TLS inspection configuration block.
 }

@@ -1,0 +1,13 @@
+<snippet>
+<content><![CDATA[
+resource "aws_continuum_collector" "${1:name}" {
+  # region = ""  # Region where this resource will be managed.
+  # type   = ""  # Collector type.
+  # kubernetes_cluster_role {}  # IAM role configuration that Continuum uses to read Kubernetes cluster context.
+  # timeouts {}
+}
+]]></content>
+<tabTrigger>aws_continuum_collector</tabTrigger>
+<scope>source.terraform</scope>
+<description>Manages the AWS Continuum collector.</description>
+</snippet>

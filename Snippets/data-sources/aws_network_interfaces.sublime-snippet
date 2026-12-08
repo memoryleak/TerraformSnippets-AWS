@@ -2,7 +2,7 @@
 <content><![CDATA[
 data "aws_network_interfaces" "${1:name}" {
   # region = ""  # Region where this resource will be managed.
-  # tags   = {}  # Map of tags, each pair of which must exactly match
+  # tags   = {}  # Map of tags, each pair of which must exactly match a pair on the desired network interfaces.
   # filter {}  # Custom filter block as described below.
   # timeouts {}
 }
